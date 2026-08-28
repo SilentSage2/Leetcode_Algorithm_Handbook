@@ -1,0 +1,9 @@
+[project]
+name = "leetcode-algorithm-handbook"
+version = "0.1.0"
+description = "Beginner-friendly Chinese handbook and tested Python implementations for LeetCode algorithms"
+requires-python = ">=3.9"
+
+[tool.ruff]
+line-length = 88
+target-version = "py39"
